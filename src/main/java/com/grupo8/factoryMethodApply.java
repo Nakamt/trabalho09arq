@@ -1,3 +1,5 @@
+package com.grupo8;
+
 interface Notification {
     void send(String message);
 }
